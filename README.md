@@ -1,5 +1,7 @@
 # Datathon · Decision (Pós-graduação em Data Analytics, FIAP)
 
+> **Versão evoluída:** [match-candidatos-vagas](https://github.com/maribarbalho/match-candidatos-vagas) avalia a recomendação por similaridade contra o histórico real da Decision (busca: AUC 0,88; decisão: AUC 0,54) e publica um [app no Hugging Face](https://huggingface.co/spaces/marianabarbalho/match-candidatos-vagas). Este repositório fica como registro da estruturação inicial das bases.
+
 Preparação das bases do Datathon da pós-graduação em Data Analytics da FIAP, com dados de recrutamento e seleção da Decision.
 
 ## O que o notebook faz
